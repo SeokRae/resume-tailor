@@ -1,0 +1,12 @@
+{
+  "name": "resume-tailor",
+  "description": "JD(채용공고) 기반 이력서 맞춤 최적화 스킬. JD를 채점 기준표로 분석하고 경험을 PHER 구조로 재구성한다.",
+  "version": "1.0.0",
+  "author": {
+    "name": "SeokRae",
+    "email": "kslbsh@gmail.com"
+  },
+  "repository": "git@github.com:SeokRae/resume-tailor.git",
+  "license": "MIT",
+  "keywords": ["resume", "이력서", "JD", "채용공고", "PHER", "이력서 첨삭", "커리어"]
+}

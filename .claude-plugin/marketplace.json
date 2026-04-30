@@ -1,0 +1,25 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "resume-tailor",
+  "description": "JD(채용공고) 기반 이력서 맞춤 최적화 플러그인",
+  "owner": {
+    "name": "SeokRae",
+    "email": "kslbsh@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "resume-tailor",
+      "description": "JD를 채점 기준표로 분석하고, 이력서의 각 경험을 PHER(문제→가설→실행→결과) 구조로 재구성하는 5-Phase 이력서 첨삭 스킬",
+      "version": "1.0.0",
+      "author": {
+        "name": "SeokRae",
+        "email": "kslbsh@gmail.com"
+      },
+      "source": "./",
+      "category": "productivity",
+      "homepage": "https://github.com/SeokRae/resume-tailor",
+      "tags": ["resume", "이력서", "JD", "채용공고", "PHER", "커리어"]
+    }
+  ],
+  "version": "1.0.0"
+}
